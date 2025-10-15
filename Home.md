@@ -1,0 +1,2 @@
+Welcome to the web3 wiki!
+[[Проект Figma](url)](https://www.figma.com/proto/AZ1TyBwaFcEtRZoWPQRNEO/Untitled?node-id=0-1&t=1GyZGIex3betU1yT-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1560)
